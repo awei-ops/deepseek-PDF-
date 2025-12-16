@@ -1,0 +1,4 @@
+openai>=0.28.0,<1.0.0
+easyinstruct>=0.1.5
+pymupdf>=1.24.0
+neo4j>=5.13.0

@@ -1,0 +1,12 @@
+{
+    "schema_path": "data/schema_prompt_academic",
+    "ICL_path": "data/ICL_prompt_academic",
+    "example_path": "data/example.json",
+    "provider": "deepseek",
+    "api_key": "sk-a1f545933e8b4a8195ef08799e79afe3",
+    "engine": "deepseek-chat",
+    "temperature": 0.3,
+    "max_tokens": 1024,
+    "n": 1
+}
+
